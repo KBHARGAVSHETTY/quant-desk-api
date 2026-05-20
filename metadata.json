@@ -1,0 +1,6 @@
+{
+  "name": "Quant Signal Lab Portal",
+  "description": "A high-performance full-stack REST API and interactive client dashboard for publishing, managing, and backtesting quantitative trading signals. Built with clean Express architecture, JWT/role authentication, and modular database repositories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
